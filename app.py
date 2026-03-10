@@ -19,7 +19,9 @@ from sumy.summarizers.lsa import LsaSummarizer
 from sumy.summarizers.luhn import LuhnSummarizer
 from sumy.summarizers.lex_rank import LexRankSummarizer
 from sumy.summarizers.text_rank import TextRankSummarizer
-
+import nltk
+nltk.download('punkt')
+nltk.download('punkt_tab')
 # Configure logging
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
@@ -504,3 +506,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
